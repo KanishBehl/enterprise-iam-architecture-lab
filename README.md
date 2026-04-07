@@ -95,6 +95,3 @@ This lab helps solution architects understand:
 
 Contributions are welcome! Please feel free to submit a Pull Request with enhancements or additional IAM features.
 
-## License
-
-This project is licensed under the MIT License.
